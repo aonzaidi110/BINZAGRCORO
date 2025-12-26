@@ -1,0 +1,140 @@
+{
+  "common": {
+    "learnMore": "Learn More",
+    "exploreBrands": "Explore Brands",
+    "partnerWithUs": "Partner With Us",
+    "viewAll": "View All",
+    "searchJobs": "Search Jobs",
+    "applyNow": "Apply Now",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "readMore": "Read More",
+    "backToHome": "Back to Home"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "brands": "Brands",
+    "products": "Products",
+    "careers": "Careers",
+    "contact": "Contact Us",
+    "news": "News",
+    "sustainability": "Sustainability",
+    "distributors": "For Distributors",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "welcome": "WELCOME TO",
+    "tagline": "MANUFACTURES OF SUNCOLA, SUNTOP AND SUNQUICK BRANDS",
+    "cta": "LEARN MORE",
+    "title": "Refreshing the Kingdom",
+    "subtitle": "Since 1976",
+    "description": "Bringing joy to millions across Saudi Arabia and the GCC with our beloved beverage brands."
+  },
+  "brands": {
+    "title": "Our Brands",
+    "subtitle": "Discover our family of refreshing beverages",
+    "suntop": {
+      "name": "Suntop",
+      "tagline": "Vitamin C Enriched Joy",
+      "description": "Delicious juice drink enriched with Vitamin C, available in 7 refreshing flavors."
+    },
+    "suncola": {
+      "name": "Suncola",
+      "tagline": "The Refreshing Cola",
+      "description": "Non-carbonated cola-flavored drink with a delicious and refreshing taste."
+    },
+    "sunquick": {
+      "name": "Sunquick",
+      "tagline": "Concentrated Goodness",
+      "description": "High quality cordial fruit drink with a refreshing and unique fruit taste."
+    }
+  },
+  "trust": {
+    "title": "Trusted Quality",
+    "iso": "ISO 22000 Certified",
+    "haccp": "HACCP Certified",
+    "sfda": "SFDA A+ Rating",
+    "workplace": "Best Place to Work"
+  },
+  "about": {
+    "title": "Our Story",
+    "subtitle": "A legacy of refreshment since 1976",
+    "history": "From our humble beginnings in Jeddah to becoming one of Saudi Arabia's most trusted beverage manufacturers.",
+    "mission": "To Refresh and Delight – bringing the 'WOW' to consumers through great tastes and amazing experiences.",
+    "stats": {
+      "countries": "Countries",
+      "employees": "Employees",
+      "servings": "Servings Annually",
+      "brands": "Iconic Brands"
+    }
+  },
+  "careers": {
+    "title": "Join Our Team",
+    "subtitle": "Build your career with a company that cares",
+    "description": "We're always looking for talented individuals who share our passion for excellence.",
+    "benefits": "Why Work With Us",
+    "openPositions": "Open Positions",
+    "noJobs": "No open positions at the moment. Check back soon!",
+    "applyFor": "Apply for"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We'd love to hear from you",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "company": "Company Name",
+      "inquiryType": "Inquiry Type",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Thank you for your message. We'll get back to you soon!",
+      "error": "Something went wrong. Please try again."
+    },
+    "inquiryTypes": {
+      "general": "General Inquiry",
+      "sales": "Sales",
+      "distribution": "Distribution Partnership",
+      "careers": "Careers",
+      "media": "Media & Press"
+    },
+    "info": {
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Working Hours"
+    }
+  },
+  "productBanner": {
+    "description": "Binzagr CO-RO employs over 300 employees and offers a professional and friendly work environment conducive to personal and professional development."
+  },
+  "aboutSection": {
+    "title": "About Us",
+    "paragraph1": "Binzagr CO-RO started its operations in 1976. Binzagr CO-RO is a hallmark of lean and efficient production as well as novel marketing practices. It produces three well known brands, namely Suntop, Suncola and Sunquick which are distributed nationwide in Saudi Arabia. The company also serves as an exporting hub to GCC and North African countries.",
+    "paragraph2": "Binzagr CO-RO is a food safety (ISO 22000 and HACCP) certified company. There is special focus on the quality of raw material, hygiene, of the plant and capability development of the workforce.",
+    "paragraph3": "Binzagr CO-RO employs over 300 employees and offers a professional and friendly work environment conducive to personal and professional development."
+  },
+  "footer": {
+    "tagline": "MANUFACTURES OF SUNCOLA, SUNTOP AND SUNQUICK BRANDS.",
+    "followUs": "Follow Us",
+    "contactUs": "Contact Us",
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Email",
+      "submit": "Subscribe"
+    },
+    "links": {
+      "company": "Company",
+      "products": "Products",
+      "support": "Support",
+      "legal": "Legal"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms & Conditions",
+      "sitemap": "Site Map"
+    },
+    "copyright": "COPYRIGHT @ BINZAGR CO-RO LTD {year}"
+  }
+}

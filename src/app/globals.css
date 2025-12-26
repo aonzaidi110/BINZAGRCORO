@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Design tokens as CSS custom properties */
+    --brand-yellow: #FDB815;
+    --brand-orange: #F7941D;
+    --brand-red: #E31837;
+    --corporate-blue: #1A365D;
+    --success-green: #38A169;
+    --neutral-dark: #1A202C;
+    --neutral-gray: #718096;
+    --neutral-light: #F7FAFC;
+
+    /* Spacing */
+    --section-padding: 5rem;
+    --section-padding-mobile: 3rem;
+    --container-max-width: 80rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-neutral-dark bg-white antialiased;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  /* RTL support */
+  [dir='rtl'] {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Container utility */
+  .container-custom {
+    @apply mx-auto max-w-container px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Section padding */
+  .section-padding {
+    @apply py-section-mobile lg:py-section;
+  }
+
+  /* Skip navigation link */
+  .skip-nav {
+    @apply absolute left-4 top-4 -translate-y-16 bg-corporate-blue text-white px-4 py-2 rounded-button z-50 transition-transform focus:translate-y-0;
+  }
+
+  /* Focus visible styles */
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow focus-visible:ring-offset-2;
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden transition-shadow duration-200 hover:shadow-md;
+  }
+
+  /* Trust bar badge */
+  .trust-badge {
+    @apply flex flex-col items-center text-center p-4;
+  }
+}
+
+@layer utilities {
+  /* Text balance for headings */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Gradient text */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-yellow to-brand-orange;
+  }
+
+  /* Animation delays for staggered effects */
+  .animation-delay-100 {
+    animation-delay: 100ms;
+  }
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+}
